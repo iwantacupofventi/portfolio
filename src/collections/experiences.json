@@ -1,23 +1,47 @@
 [
 	{
-		"dates": "June 2018 · Present",
-		"role": "Front-end Engineer",
-		"company": "Full Truck Alliance",
-		"description": "Responsible for customer service and CRM system front-end development.",
-		"logo": "/assets/images/experiences/fta.ico"
+		"dates": "June 2026 · August 2026",
+	  "role": "Mechanical Design Engineer Intern",
+		"company": "PokeBot",
+		"description": [
+			"Designed and built a dual-arm, 7-DOF per arm, kinematically equivalent wearable exoskeleton using Creo top-down design for robot teleoperation and imitation learning data collection",
+			"Drove two complete design iterations from zero; achieved an 80% weight reduction by replacing CAN bus encoders with magnetic encoder modules; validated critical brackets with structural FEA",
+			"Soldered and assembled magnetic encoder modules for all 14 joints; routed wiring and cables; assembled and tested the full wearable prototype"
+	  ],
+		"logo": "/assets/images/experiences/pokebot_circle.png"
 	},
 	{
-		"dates": "July 2015 · June 2018",
-		"role": "Front-end Engineer",
-		"company": "YOHO!",
-		"description": "Responsible for mobile front-end development of e-commerce platform.",
-		"logo": "/assets/images/experiences/yoho.ico"
+		"dates": "September 2025 · Present",
+		"role": "Mechanical Engineer",
+		"company": "Cornell Cup Robotics",
+		"description": [
+			"Led mechanical design and fabrication of a 14-servo quadruped robot on the XRP platform, owning all CAD, 3D printing, material procurement, and assembly",
+			"Designed and iterated a 2-DOF head mechanism for the quadruped robot from a ball-and-socket mechanism to a compact turret design with pitch/yaw motion; prototype demonstrated at FRC World Championship",
+	  	"Developed motor mounts and rack-and-pinion syringe ballast mechanisms for a submersible robot, enabling depth regulation and underwater data collection"
+		],
+		"logo": "/assets/images/experiences/cup-logo.svg"
 	},
 	{
-		"dates": "September 2014 · July 2015 ",
-		"role": "Node.JS Developer",
-		"company": "WuLian",
-		"description": "Intern, involved in the development of Internet of Things cloud systems.",
-		"logo": "/assets/images/experiences/wulian.ico"
+		"dates": "January 2025 · Present",
+		"role": "Undergraduate Teaching Assistant",
+		"company": "Cornell Ann S. Bowers College of Computing and Information Science",
+		"description": [
+			"Served as a consultant for an introductory computing course, supporting students in core programming concepts",
+    	"Staffed weekly lab sections; graded assignments and exams; and proctored exams",
+    	"Held office hours and one-on-one consulting sessions, breaking down complex concepts to improve student understanding"
+		],
+		"logo": "/assets/images/experiences/cornell_seal_simple_web_b31b1b.png"
+	},
+	{
+		"dates": "February 2024 · July 2024 ",
+		"role": "Research Engineer Intern for Energy Management System",
+		"company": "Bosch",
+		"description": [
+    	"Fabricated carbon capture material for CO2 and moisture adsorption to reduce HVAC load in buildings",
+    	"Operated and calibrated a climate control chamber to simulate controlled temperature and humidity conditions for material performance evaluation",
+    	"Designed and 3D-printed custom experimental sample holders",
+    	"Analyzed experimental data to evaluate adsorption efficiency, regeneration behavior, and thermal performance"
+  	],
+		"logo": "/assets/images/experiences/bosch-seeklogo.png"
 	}
 ]

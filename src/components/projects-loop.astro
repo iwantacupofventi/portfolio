@@ -1,0 +1,18 @@
+---
+import Project from "./project.astro";
+import { getSortedProjects } from "../lib/projects";
+
+const projects = await getSortedProjects();
+---
+
+{
+	projects.map((project) => (
+		<Project
+			title={project.data.title}
+			description={project.data.description}
+			image={project.data.image}
+			tools={project.data.tools}
+			url={`/projects/${project.slug}`}
+		/>
+	))
+}
