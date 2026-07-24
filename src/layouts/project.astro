@@ -83,7 +83,7 @@ const { title, description, image, dateFormatted, tools = [], role, links = [] }
           tools.length > 0 && (
             <div class="mb-6">
               <p class="mb-2 text-xs font-semibold tracking-wide uppercase text-neutral-500 dark:text-neutral-400">
-                Tools & methods
+                Tools
               </p>
               <div class="flex flex-wrap gap-2">
                 {tools.map((tool) => (
@@ -131,7 +131,7 @@ const { title, description, image, dateFormatted, tools = [], role, links = [] }
     </div>
 
     <article
-      class="w-full max-w-2xl mx-auto mb-20 prose-sm prose px-7 lg:px-0 lg:prose-lg dark:prose-invert"
+      class="w-full max-w-2xl mx-auto mb-20 px-7 lg:px-0 prose prose-sm prose-project dark:prose-invert"
     >
       <slot />
     </article>

@@ -25,8 +25,8 @@ const projects = await getLatestProjects(3);
           title={project.data.title}
           description={project.data.description}
           image={project.data.image}
-          tools={project.data.tools}
           url={`/projects/${project.slug}`}
+          showTools={false}
         />
       ))
     }
