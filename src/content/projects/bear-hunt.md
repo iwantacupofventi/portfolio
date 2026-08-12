@@ -1,13 +1,14 @@
 ---
 layout: ../../layouts/project.astro
 title: Bear Hunt
-description: Android application for an interactive bear-tracking experience
-dateFormatted: Fall 2023
-role: Android development and UI design
+description: Location-based college campus mobile game
+image: /assets/images/projects/bear_hunt/bear.png
+dateFormatted: FALL 2025
+role: Backend development and database design
 tools:
   - Python
   - SQLAlchemy
-  - Github
+  - GitHub
   - Docker
 order: 1
 featured: true
@@ -16,16 +17,38 @@ links: []
 
 ## Overview
 
-Bear Hunt is an Android app built to deliver a location-based scavenger hunt experience. Users follow clues, check progress, and interact with content designed for mobile-first discovery.
+Bear Hunt is a location-based mobile game where students hunt down a designated "Bear" on campus using photo clues and text hints. Each day, a new player is randomly selected as the Bear, and hunters have 24 hours to find them, enter their secret code, and earn points. The faster they find the Bear, the more points they earn. I worked on backend development, database design, and API architecture in a team of 6 members.
 
-## App design
 
-The interface focuses on clear navigation between hunt stages, readable clue presentation, and feedback when users reach checkpoints. Layouts were designed for different screen sizes with emphasis on usability outdoors.
+## How It Works
 
-## Development
+For hunters, each day begins with a new challenge to find the Bear using photo clues and text hints before time runs out. Players earn up to 24 points per day, losing one point every hour they take to find the Bear. 
 
-Core features include hunt state management, user progress tracking, and dynamic content updates. The app architecture separates UI, data, and game logic so new hunts can be added without rewriting the base experience.
+On the other hand, the Bear uploads a selfie and drops location hints throughout the day. A daily secret code is generated that hunters must retrieve from the Bear to claim their find. Points accumulate across the semester, and seasonal leaderboards determine end-of-semester rankings and prizes.
+<br>
 
-## Results
 
-The project delivered a functional Android application with a polished user flow from hunt start to completion. It strengthened skills in mobile UI patterns, Android lifecycle management, and integrating backend services for live content.
+## Outcome
+
+We collaborated using GitHub for version control and Docker for containerized deployment, delivering a working product within the hackathon timeline.
+
+---
+
+Here is a demo of the Bear Hunt android app, featuring the UI of both the hunter and bear.
+
+<iframe 
+  width="100%" 
+  height="500" 
+  src="https://www.youtube.com/embed/z6Ip0L0VEno" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+
+<iframe 
+  width="100%" 
+  height="500" 
+  src="https://www.youtube.com/embed/b2kxClhEn_4" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+

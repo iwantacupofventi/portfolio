@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/project.astro
 title: Open Design Project
-description: MAE 2250, Intro to Mechanical Design
-image: /assets/images/projects/mae2250/IMG_1022.jpeg
-dateFormatted: Spring 2026
+description: MAE 2250 Intro to Mechanical Design
+image: /assets/images/projects/odp/IMG_1022.jpeg
+dateFormatted: SPRING 2026
 role: Concept development, mechanical design, and prototyping
 tools:
   - Autodesk Fusion
@@ -53,9 +53,9 @@ Our design consists of:
 
 Here is a drawing of our design and a picture of our prototype:
 
-![Prototype drawing](/assets/images/projects/mae2250/prototype-drawing.png)
+![Prototype drawing](/assets/images/projects/odp/prototype-drawing.png)
 
-![Functional prototype](/assets/images/projects/mae2250/IMG_0121.jpg)
+![Functional prototype](/assets/images/projects/odp/IMG_0121.jpg)
 
 ### What was tested
 
@@ -92,7 +92,7 @@ The design has two main subsystems:
 
 Key features include the 3D-printed trigger shaft, acrylic canister housing, crank handle, bearings, and gimbal rings.
 
-![Final prototype](/assets/images/projects/mae2250/IMG_1022.jpeg)
+![Final prototype](/assets/images/projects/odp/IMG_1022.jpeg)
 
 ### How it works
 

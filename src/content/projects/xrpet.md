@@ -1,11 +1,12 @@
 ---
 layout: ../../layouts/project.astro
 title: XRPet
-description: 3D printed quadrupedal robot with 3 DOF per leg
+description: 3D printed robot dog with 3 DOF per leg
+image: /assets/images/projects/xrpet/xrpetwdog.png
 dateFormatted: Spring 2025
-role: Mechanical design, fabrication, and controls
+role: Mechanical design, CAD, prototyping, and fabrication
 tools:
-  - Fusion 360
+  - Autodesk Fusion
   - 3D printing 
 order: 4
 featured: true
@@ -14,20 +15,82 @@ links: []
 
 ## Overview
 
-XRPet is a low-cost quadruped robot built to explore legged locomotion, modular mechanical design, and embedded control. Each leg uses three degrees of freedom to keep the kinematics tractable while still allowing useful gait patterns on flat ground.
+XRPet is a 14-servo quadruped robot dog built on the XRP robotics platform, developed by Cornell Cup Robotics in collaboration with Mellon Lab. The project aimed to create a working prototype for demonstration at the FRC World Championship in Houston.
 
-## CAD & mechanical design
+I led the mechanical design and fabrication of the robot's body and head mechanism, iterating on Mellon Lab's initial designs to improve functionality and reliability. I designed, 3D printed, and assembled all mechanical components, and was responsible for the full mechanical integration of the robot.
 
-The chassis and leg assemblies were designed for printability and easy iteration. Joint layouts prioritize accessible servo mounting, predictable load paths, and enough clearance for wiring through the body. Leg segments were sized to balance reach, stiffness, and print time.
+## Body
+
+The body serves as the central structure of the robot, providing connections for the legs and head. I adapted Mellon Lab's initial body design, modifying the side plates for tighter screw hole tolerances and extending the electrical board layout vertically to create additional space for improved wire management and component organization.
+
+<!-- <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start;">
+  <img src="/assets/images/projects/xrpet/leg.png" style="height: 220px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/2legs.png" style="height: 220px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/body.png" style="height: 220px; width: auto; object-fit: contain;" />
+</div> -->
+
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start;">
+  <img src="/assets/images/projects/xrpet/leg.png" style="height: 420px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/2legs.png" style="height: 420px; width: auto; object-fit: contain;" />
+</div>
+<img src="/assets/images/projects/xrpet/body.png" />
+
+
+## Head Mechanism
+
+The head mechanism was designed to give XRPet expressive motion capabilities, enabling it to nod (pitch) and turn (yaw) its head using two servo motors.
+
+<!-- **First Iteration: Ball-and-Socket Design** -->
+<h3 class="text-[17px] font-bold mt-6 mb-4">First Iteration: Ball-and-Socket Design</h3>
+
+The initial design used a ball-and-socket mechanism to create two-degree-of-freedom motion. A spherical ball component served as the neck, with a rod extending downward to transfer motion from the motors to the head. Pitch was controlled using a sector gear driven by a servo, while yaw was achieved through a pin-in-slot mechanism. The design successfully combined pitch and yaw motion but took up significant space, motivating a redesign.
+
+<!-- <img src="/assets/images/projects/xrpet/ballinsocket.png" style="width: 80%;" />
+<img src="/assets/images/projects/xrpet/balldrawing.jpg" style="width: 80%;" /> -->
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start;">
+  <img src="/assets/images/projects/xrpet/ballinsocket.png" style="height: 300px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/balldrawing.jpg" style="height: 300px; width: auto; object-fit: contain;" />
+</div>
+
+
+
+<h3 class="text-[17px] font-bold mt-6 mb-4">Second Iteration: Turret Mechanism</h3>
+
+To reduce size and simplify the motion system, I redesigned the head as a compact turret mechanism. One servo mounted below the base plate rotates the head left and right (yaw), while a second servo on the upper section moves the head up and down (pitch). The pitch mechanism uses a servo horn on one side and a ball bearing support on the opposite side for smooth, aligned motion. 
+
+
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 250px;">
+    <iframe 
+      width="100%" 
+      height="400" 
+      src="https://www.youtube.com/embed/y3At0-sZLsY" 
+      frameborder="0" 
+      allowfullscreen>
+    </iframe>
+  </div>
+  <div style="flex: 1; min-width: 250px;">
+    <iframe 
+      width="100%" 
+      height="400" 
+      src="https://www.youtube.com/embed/e5qjFLgUdLk" 
+      frameborder="0" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+The turret mechanism was mounted onto the body using a press-fit rotating interface that allows the bottom plate to twist left and right, supporting the yaw motion of the head while keeping the mechanism integrated with the existing body structure. A servo mount was added directly onto the shoulder plate assembly below the turret plate, actuating the turning motion from underneath.
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start;">
+  <img src="/assets/images/projects/xrpet/cad_head1.png" style="height: 250px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/cad_head2.png" style="height: 250px; width: auto; object-fit: contain;" />
+</div>
 
 ## Fabrication
 
 Parts were printed in PETG for a balance of strength and impact resistance. Fit checks and subassembly tests happened before final integration so tolerances around servo horns and bearing pockets could be adjusted quickly.
 
-## Electronics & controls
-
-Each leg is actuated with hobby servos driven from an embedded controller. Gait logic coordinates leg phasing and foot placement for forward motion. The current focus is stable standing and repeatable stepping before adding sensing or terrain adaptation.
-
-## Results & next steps
-
-The platform validates the leg geometry and assembly workflow. Planned improvements include stiffer hip mounts, cleaner cable routing, IMU feedback for balance, and tuning gaits for smoother locomotion.

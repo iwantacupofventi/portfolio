@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/project.astro
 title: Heat Transfer Device Analysis
-description: ENGRD 2210, Thermodynamics
-dateFormatted: Fall 2025
+description: ENGRD 2210 Thermodynamics
+image: /assets/images/projects/thermodynamics/IMG_7518.jpg
+dateFormatted: FALL 2025
 role: Analysis, modeling, and technical reporting
 # tools:
 #   - Heat exchanger analysis
@@ -12,21 +13,71 @@ order: 2
 featured: true
 links: []
 ---
-As part of a Thermodynamics ENGRD 2210 class assignment, we were tasked to analyze a real-world instance of a device or system that we have learned about in this course, explain how it works in detail, and discuss how its performance would change under a change in design or operating conditions.
+## Overview
 
-I chose to analyze a heat exchanger driven by two pumps. Below is a photo showing the internal structure of the heat exchanger:
+As part of a Thermodynamics ENGRD 2210 class assignment, I analyzed a heat exchanger driven by two pumps to understand how flow rate and flow configuration affect heat transfer performance.
 
-IMG 7519 in mae2210 projects
+The experimental setup consisted of two water reservoirs — a hot bucket with an immersion heater and a cold insulated bucket with ice. Water from each reservoir was circulated through the heat exchanger under three conditions:
 
-The experimental setup consisted of two water reservoirs. The hot reservoir was a bucket fitted with an immersion heater and pump, while the cold reservoir was a Styrofoam-insulated bucket with a second pump. Water from each reservoir was circulated through the heat exchanger. Here is a picture of our setup:
+1. Slow counter-flow
+2. Fast counter-flow
+3. Fast parallel-flow
 
-IMG 7524
+![Experimental setup](/assets/images/projects/thermodynamics/IMG_7524.jpg)
 
-We set and measure the temperature of these two reservoirs to start at around 40 degrees celsius for the hot reservoir, and about 5 degrees celsius for the cold reservoir. We took 3 trials, one where the heat exchanger operated in counter flow with a slower mass flow rate, one where it operated in counter flow with a faster mass flow rate, and one where we operated the heat exchanger in parallel flow with the same faster mass flow rate. Here are the results that we collected:
+Here is a photo showing the internal structure of the heat exchanger:
+<img src="/assets/images/projects/thermodynamics/IMG_7519.jpg" alt="Internal Structure" style="width: 80%;" />
+<br>
 
-Now, for the analysis. I first compared and analyzed the results from the first and second trial which compared slow counter flow to fast counter flow, to analyze the effect of flow rate:
+## Key Findings
 
-From these results, Trial 2 had slightly lower effectiveness (57.9% vs 59.7%) than Trial 1, which makes sense as the faster flow rate gives the hot and cold water less time to exchange heat as they pass through the heat exchanger. However, the higher flow rate in Trial 2 would result in greater total heat transfer rate (W) despite lower efficiency per unit mass. This shows that despite lower effectiveness, having a higher flow rate may still be better for applications that need maximum total heat transfer rather than maximum efficiency.
+**1. Flow Rate Trade-off**
 
-Now, I analyze Trial 3, comparing fast counter flow to fast parallel flow, to examine the effect of flow configuration at the same high flow rate:
+| Condition | Effectiveness | Heat Transfer Rate |
+|-----------|---------------|-------------------|
+| Slow counter-flow | 59.7% | Lower total heat transfer |
+| Fast counter-flow | 57.9% | Higher total heat transfer |
 
+Faster flow reduced effectiveness (59.7% → 57.9%) but increased total heat transfer rate, revealing a trade-off between efficiency per unit mass and total throughput.
+
+<!-- ![Flow rate comparison](/assets/images/projects/thermodynamics/trial1-2.jpeg) -->
+<img src="/assets/images/projects/thermodynamics/trial1-2.jpeg" style="width: 67%;" class="grayscale"/>
+<br>
+
+**2. Flow Configuration**
+
+| Configuration | Effectiveness |
+|---------------|---------------|
+| Fast counter-flow | 57.9% |
+| Fast parallel-flow | 44.1% |
+
+Counter-flow significantly outperformed parallel flow (57.9% vs 44.1%). In parallel flow, both fluids approach similar temperatures by the exit (hot drops to 20°C, cold rises to 16.5°C), leaving only a 3.5°C difference to drive heat transfer. Counter-flow maintains larger temperature differences along the entire length.
+
+<!-- ![Flow configuration comparison](/assets/images/projects/thermodynamics/trial3.jpeg) -->
+<img src="/assets/images/projects/thermodynamics/trial3.jpeg" style="width: 70%;" />
+<br>
+
+**3. Heat Loss Analysis**
+
+Energy balance analysis showed that:
+- **Trial 1 (slow counter-flow):** Minimal heat loss (near ideal performance)
+- **Trial 2 (fast counter-flow):** Increased heat loss (higher flow rate, greater uncertainty)
+- **Trial 3 (fast parallel-flow):** Largest heat loss (lower effectiveness left more thermal energy available for dissipation)
+
+<!-- ![Heat loss results](/assets/images/projects/thermodynamics/qloss.jpeg) -->
+<img src="/assets/images/projects/thermodynamics/qloss.jpeg" style="width: 70%;" />
+<br>
+
+## Limitations & Takeaways
+
+**Limitations:**
+- Lack of direct mass flow rate measurements
+- Steady-state assumption
+- Manual temperature measurements introduced uncertainty
+
+**Overall Takeaways:**
+- Counter-flow consistently outperformed parallel flow
+- Higher flow rates reduce effectiveness but increase total heat transfer
+- Parallel flow performed worst due to limited temperature difference at the exit
+
+---
