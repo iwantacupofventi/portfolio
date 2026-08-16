@@ -1,0 +1,88 @@
+---
+const languages = [
+	"Python",
+	"Java",
+	"C",
+	"C++",
+	"MATLAB",
+	"JavaScript",
+	"HTML/CSS",
+	"RISC-V Assembly",
+];
+
+const tools = [
+	"Creo",
+	"SOLIDWORKS",
+	"Autodesk Fusion",
+	"ANSYS Mechanical",
+	"ANSYS Granta",
+	"Arduino",
+	"Soldering",
+	"Blender",
+	"Git",
+	"Docker",
+	"LaTeX",
+];
+---
+
+<div class="relative flex flex-col justify-start pl-12 pb-2">
+  <div
+    class="absolute top-0 left-0 z-40 flex items-center justify-center -translate-x-1/2 bg-white border border-solid rounded-full dark:bg-neutral-950 w-14 h-14 border-neutral-300 dark:border-neutral-700"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.75"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="text-neutral-600 dark:text-neutral-400"
+      aria-hidden="true"
+    >
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+    </svg>
+  </div>
+
+  <p class="text-xs uppercase text-neutral-400 dark:text-neutral-500 tracking-widest">
+    Proficiencies
+  </p>
+  <h3 class="my-1 text-lg font-bold dark:text-neutral-100">Technical Skills</h3>
+  <p class="mb-4 text-sm font-medium dark:text-neutral-300">
+    Languages, CAD, simulation, and fabrication tools
+  </p>
+
+  <div class="space-y-4">
+    <div>
+      <p class="mb-2 text-xs font-semibold tracking-wide uppercase text-neutral-500 dark:text-neutral-400">
+        Languages
+      </p>
+      <div class="flex flex-wrap gap-2">
+        {
+          languages.map((language) => (
+            <span class="px-2.5 py-1 text-xs font-medium rounded-full border border-solid border-neutral-300 bg-neutral-50 text-neutral-700 dark:border-neutral-600 dark:bg-neutral-900 dark:text-neutral-300">
+              {language}
+            </span>
+          ))
+        }
+      </div>
+    </div>
+
+    <div>
+      <p class="mb-2 text-xs font-semibold tracking-wide uppercase text-neutral-500 dark:text-neutral-400">
+        Tools
+      </p>
+      <div class="flex flex-wrap gap-2">
+        {
+          tools.map((tool) => (
+            <span class="px-2.5 py-1 text-xs font-medium rounded-full border border-solid border-neutral-300 bg-neutral-50 text-neutral-700 dark:border-neutral-600 dark:bg-neutral-900 dark:text-neutral-300">
+              {tool}
+            </span>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</div>

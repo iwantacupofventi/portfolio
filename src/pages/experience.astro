@@ -2,34 +2,19 @@
 import experiences from "../collections/experiences.json";
 import AboutExperience from "../components/about-experience.astro";
 import PageHeading from "../components/page-heading.astro";
+import TechnicalSkills from "../components/technical-skills.astro";
 import Layout from "../layouts/main.astro";
 ---
 
 <Layout title="Work Experience">
   <section class="relative z-20 max-w-3xl mx-auto my-12 px-7 lg:px-0">
-    <PageHeading
-      title="Work Experience"
-    />
+    <PageHeading title="Work Experience" />
 
-    <!-- <img src="/assets/images/about.jpg" class="relative z-30 w-full my-10 rounded-xl" /> -->
-<!-- 
-    <h2 class="mb-2 text-2xl font-bold dark:text-neutral-200">Short Bio</h2>
-    <p
-      class="text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg"
-    >
-      Front-end cutter 🧑🏻‍💻, back-end amateur 🤷🏻‍♂️, operations digging holes person 🤦🏻‍♂️.
-    </p> -->
-
-    <!-- <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
-      Experience
-    </h2> -->
     <div class="px-5 py-10">
       {
         experiences.map((experience) => {
           return (
-            <div class="pb-10 border-l border-gray-200 last:border-l-0 dark:border-neutral-700">
+            <div class="pb-10 border-l border-gray-200 dark:border-neutral-700">
               <AboutExperience
                 dates={experience.dates}
                 role={experience.role}
@@ -41,49 +26,10 @@ import Layout from "../layouts/main.astro";
           )
         })
       }
+
+      <div class="border-l border-gray-200 dark:border-neutral-700">
+        <TechnicalSkills />
+      </div>
     </div>
-
-
-<h2 class="mt-0 mb-5 text-2xl font-bold dark:text-neutral-200">Technical Skills</h2>
-
-<p class="text-[15px] text-neutral-600 dark:text-neutral-400 mb-3">
-  <span class="font-semibold text-neutral-800 dark:text-neutral-200">Languages:&nbsp;</span> Python, Java, C, C++, MATLAB, JavaScript, HTML/CSS, RISC-V Assembly
-</p>
-
-<p class="text-[15px] text-neutral-600 dark:text-neutral-400 mb-10">
-  <span class="font-semibold text-neutral-800 dark:text-neutral-200">Tools:&nbsp;</span> Creo, SOLIDWORKS, Autodesk Fusion, ANSYS Mechanical, ANSYS Granta, Arduino, Soldering, Blender, Git, Docker, LaTeX
-</p>
-<!-- 
-<h2 class="mt-0 mb-4 text-2xl font-bold dark:text-neutral-200">Technical Skills</h2>
-
-<p class="text-sm font-medium text-neutral-600 dark:text-neutral-400 mb-2">Languages</p>
-<div class="flex flex-wrap gap-2 mb-4">
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Python</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Java</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">C</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">C++</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">MATLAB</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">JavaScript</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">HTML/CSS</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">RISC-V Assembly</span>
-</div>
-
-<p class="text-sm font-medium text-neutral-600 dark:text-neutral-400 mb-2">Tools</p>
-<div class="flex flex-wrap gap-2 mb-8">
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Creo</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">SOLIDWORKS</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Autodesk Fusion</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">ANSYS Mechanical</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">ANSYS Granta</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Arduino</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700 ">Soldering</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Blender</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Git</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">Docker</span>
-  <span class="px-3 py-1 text-sm rounded-full border border-neutral-300 dark:border-neutral-700">LaTeX</span>
-</div> -->
-
-<!-- <br> -->
-
   </section>
 </Layout>

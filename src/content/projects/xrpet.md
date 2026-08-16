@@ -17,7 +17,10 @@ links: []
 
 XRPet is a 14-servo quadruped robot dog built on the XRP robotics platform, developed by Cornell Cup Robotics in collaboration with Mellon Lab. The project aimed to create a working prototype for demonstration at the FRC World Championship in Houston.
 
-I led the mechanical design and fabrication of the robot's body and head mechanism, iterating on Mellon Lab's initial designs to improve functionality and reliability. I designed, 3D printed, and assembled all mechanical components, and was responsible for the full mechanical integration of the robot.
+I led the mechanical design and fabrication of the robot's body and head mechanism, iterating on Mellon Lab's initial designs to improve functionality and reliability. I designed, 3D printed, and assembled all mechanical components, and was responsible for the full mechanical integration of the robot. 
+
+All parts of XRPet was printed in PLA, with the exception of TPU for the feet to provide a softer, more flexible contact surface with the ground. 
+
 
 ## Body
 
@@ -90,7 +93,22 @@ The turret mechanism was mounted onto the body using a press-fit rotating interf
   <img src="/assets/images/projects/xrpet/cad_head2.png" style="height: 250px; width: auto; object-fit: contain;" />
 </div>
 
-## Fabrication
+<iframe 
+  width="100%" 
+  height="500" 
+  src="https://www.youtube.com/embed/YuZuSgWlp7s" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
 
-Parts were printed in PETG for a balance of strength and impact resistance. Fit checks and subassembly tests happened before final integration so tolerances around servo horns and bearing pockets could be adjusted quickly.
 
+## Outcome
+
+The final XRPet prototype was successfully assembled and demonstrated at the FRC World Championship in Houston. The turret head mechanism allowed for smooth pitch and yaw motion, and the body provided a stable platform for the 14-servo system.
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start;">
+  <img src="/assets/images/projects/xrpet/shakehand.png" style="height: 320px; width: auto; object-fit: contain;" />
+  <img src="/assets/images/projects/xrpet/sideprofile.png" style="height: 320px; width: auto; object-fit: contain;" />
+</div>
+
+<img src="/assets/images/projects/xrpet/professional.png" />
