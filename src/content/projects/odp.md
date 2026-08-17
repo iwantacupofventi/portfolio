@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/project.astro
-title: Open Design Project
-description: MAE 2250 Intro to Mechanical Design
+title: Removal of Spotted Lanternflies
+description: Open design project for Intro to Mechanical Design
 image: /assets/images/projects/odp/IMG_1022.jpeg
 dateFormatted: SPRING 2026
 role: Concept development, mechanical design, and prototyping

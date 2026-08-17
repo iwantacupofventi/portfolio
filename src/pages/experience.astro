@@ -12,9 +12,15 @@ import Layout from "../layouts/main.astro";
 
     <div class="px-5 py-10">
       {
-        experiences.map((experience) => {
+        experiences.map((experience, index) => {
+          const isLast = index === experiences.length - 1;
           return (
-            <div class="pb-10 border-l border-gray-200 dark:border-neutral-700">
+            <div
+              class:list={[
+                "pb-10 border-l border-gray-200 dark:border-neutral-700",
+                { "border-l-0": isLast },
+              ]}
+            >
               <AboutExperience
                 dates={experience.dates}
                 role={experience.role}
@@ -26,10 +32,10 @@ import Layout from "../layouts/main.astro";
           )
         })
       }
+    </div>
 
-      <div class="border-l border-gray-200 dark:border-neutral-700">
-        <TechnicalSkills />
-      </div>
+    <div class="px-5 pb-10">
+      <TechnicalSkills />
     </div>
   </section>
 </Layout>

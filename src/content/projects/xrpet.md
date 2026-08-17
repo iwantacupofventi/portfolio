@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/project.astro
 title: XRPet
-description: 3D printed robot dog with 3 DOF per leg
+description: 3D printed robot dog with 14 degrees of freedom
 image: /assets/images/projects/xrpet/xrpetwdog.png
-dateFormatted: Spring 2025
+dateFormatted: SPRING 2026
 role: Mechanical design, CAD, prototyping, and fabrication
 tools:
   - Autodesk Fusion

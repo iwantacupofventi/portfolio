@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/project.astro
 title: Heat Transfer Device Analysis
-description: ENGRD 2210 Thermodynamics
+description: Thermodynamics analysis
 image: /assets/images/projects/thermodynamics/IMG_7518.jpg
 dateFormatted: FALL 2025
 role: Analysis, modeling, and technical reporting
@@ -68,16 +68,8 @@ Energy balance analysis showed that:
 <img src="/assets/images/projects/thermodynamics/qloss.jpeg" style="width: 70%;" />
 <br>
 
-## Limitations & Takeaways
+## Overall
 
-**Limitations:**
-- Lack of direct mass flow rate measurements
-- Steady-state assumption
-- Manual temperature measurements introduced uncertainty
-
-**Overall Takeaways:**
-- Counter-flow consistently outperformed parallel flow
-- Higher flow rates reduce effectiveness but increase total heat transfer
-- Parallel flow performed worst due to limited temperature difference at the exit
+Counter-flow consistently outperformed parallel flow, maintaining higher effectiveness and lower heat loss, while higher flow rates reduced effectiveness but increased total heat transfer. Limitations included the lack of direct mass flow rate measurements, steady-state assumptions, and manual temperature readings. The results highlight why counter-flow designs are preferred in real-world HVAC applications.
 
 ---
