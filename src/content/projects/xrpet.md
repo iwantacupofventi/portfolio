@@ -111,4 +111,4 @@ The final XRPet prototype was successfully assembled and demonstrated at the FRC
   <img src="/assets/images/projects/xrpet/sideprofile.png" style="height: 320px; width: auto; object-fit: contain;" />
 </div>
 
-<img src="/assets/images/projects/xrpet/professional.png" />
+<img src="/assets/images/projects/xrpet/IMG_1722.JPG" />
