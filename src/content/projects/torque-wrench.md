@@ -6,7 +6,7 @@ image: /assets/images/projects/torque-wrench/improvednormalstresszoom.png
 dateFormatted: FALL 2026
 role: Beam analysis, Modeling and Design Validation
 tools: [ANSYS, MATLAB, Autodesk Fusion]
-order: 5
+order: 6
 ---
 
 For my Mechanics of Materials project, I evaluate a horizontally indicating, non-ratcheting torque wrench with a 3/8-inch square drive. At 600 in·lbf, the handle must deflect at least 1.00 in, with safety factors of at least 2.0 for static strength, 2.0 for fracture from a 0.04-in edge crack, and 1.5 for fatigue under fully reversed torque for 100,000 cycles.

@@ -8,9 +8,6 @@ role: Concept development, mechanical design, and prototyping
 tools:
   - Autodesk Fusion
   - 3D Printing
-  - Lathe
-  - Mill
-  - Drill Press
 order: 3
 featured: true
 links: []

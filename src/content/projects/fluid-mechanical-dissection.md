@@ -5,7 +5,7 @@ description: Airflow and fuel delivery in a string trimmer carburetor
 image: /assets/images/projects/fluid-mechanical-dissection/exploded_FMD.png
 dateFormatted: FALL 2026
 role: Intake Flow Modeling and Analysis
-order: 6
+order: 5
 ---
 
 For our MAE 3230 Fluid-Mechanical Dissection, my team took apart an ECHO two-stroke trimmer and traced the flow of air, fuel, and exhaust.
@@ -46,7 +46,7 @@ Here’s the teardown video of our team taking apart the two-stroke string trimm
 
 ## Fluid mechanics analysis video
 
-We analyzed how air enters the carburetor, how the crankcase compresses the air–fuel mixture, and how exhaust gases leave the cylinder.
+Below is our analysis of the fluid mechanics governing the two-stroke engine.
 
 <iframe
   src="https://www.youtube.com/embed/4IgqqM_ml7s"
