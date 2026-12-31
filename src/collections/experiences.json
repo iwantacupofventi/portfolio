@@ -15,14 +15,14 @@
 		"role": "Mechanical Engineer",
 		"company": "Cornell Cup Robotics",
 		"description": [
-			"Led mechanical design and fabrication of a 14-servo quadruped robot on the XRP platform, owning all CAD, 3D printing, material procurement, and assembly",
-			"Designed and iterated a 2-DOF head mechanism for the quadruped robot from a ball-and-socket mechanism to a compact turret design with pitch/yaw motion; prototype demonstrated at FRC World Championship",
-	  	"Developed motor mounts and rack-and-pinion syringe ballast mechanisms for a submersible robot, enabling depth regulation and underwater data collection"
+			"Led a 6 member mechanical team in redesigning Xplorer, a dual-thruster submersible, and designed a compact, modular chassis that reduced the estimated mass required for neutral buoyancy by 30%",
+			"Redesigned the syringe-based ballast system using a motor-driven lead screw; increased ballast capacity by 150% from 120 mL to 300 mL",
+	  	"Designed and fabricated XRPet, a 14-servo quadruped robot featuring a compact 2-DOF turret mechanism for head pitch and yaw; prototype demonstrated at the FRC World Championshi"
 		],
 		"logo": "/assets/images/experiences/cup-logo.svg"
 	},
 	{
-		"dates": "January 2025 · Present",
+		"dates": "January 2025 · December 2026",
 		"role": "Undergraduate Teaching Assistant",
 		"company": "Cornell Ann S. Bowers College of Computing and Information Science",
 		"description": [

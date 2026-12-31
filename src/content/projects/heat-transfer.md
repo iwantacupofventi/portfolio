@@ -15,7 +15,7 @@ links: []
 ---
 ## Overview
 
-As part of a Thermodynamics (ENGRD 2210) class assignment, I analyzed a heat exchanger driven by two pumps to understand how flow rate and flow configuration affect heat transfer performance.
+As part of a Thermodynamics class assignment, I analyzed a heat exchanger driven by two pumps to understand how flow rate and flow configuration affect heat transfer performance.
 
 The experimental setup consisted of two water reservoirs — a hot bucket with an immersion heater and a cold insulated bucket with ice. Water from each reservoir was circulated through the heat exchanger under three conditions:
 
